@@ -1,3 +1,6 @@
+const apiKey = "";
+const opciones = { headers: apiKey ? { "x-api-key": apiKey } : {} };
+
 function cargar(url) {
     document.getElementById("normal").disabled = true;
     document.getElementById("fallo").disabled = true;

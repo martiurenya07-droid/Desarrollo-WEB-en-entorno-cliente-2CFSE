@@ -1,3 +1,6 @@
+const apiKey = "";
+const opciones = { headers: apiKey ? { "x-api-key": apiKey } : {} };
+
 fetch("https://reqres.in/api/users", {
     method: "POST",
     headers: { ...opciones.headers, "Content-Type": "application/json" },
