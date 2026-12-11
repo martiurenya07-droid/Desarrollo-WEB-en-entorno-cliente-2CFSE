@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Práctica 3: Mapa AEMET (opcional)</title>
+        <link rel="stylesheet" href="estilos.css" />
+    </head>
+    <body>
+        <h1>Práctica 3: Mapa AEMET (opcional)</h1>
+        <a href="index.html">Volver al inicio</a>
+        <div id="formulario">
+            <label for="clave">API Key:</label> <input id="clave" type="password" />
+            <button id="cargar">Cargar mapa</button>
+        </div>
+        <p id="error"></p>
+        <img
+            id="mapa"
+            alt="Mapa meteorológico"
+            hidden
+            style="width: 100%; max-width: 1000px; height: auto"
+        />
+        <script src="practica3.js"></script>
+    </body>
+</html>

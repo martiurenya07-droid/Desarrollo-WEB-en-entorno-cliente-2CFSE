@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+li {
+    margin: 10px 0;
+}
+button,
+input {
+    padding: 8px;
+    margin: 10px 0;
+}
+a {
+    color: #1556a0;
+}
+#foto {
+    margin-top: 20px;
+}
+#error {
+    color: #b00020;
+}
