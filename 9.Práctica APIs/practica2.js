@@ -40,7 +40,8 @@ iniciar.addEventListener("click", async () => {
     } catch {
         if (flujo) flujo.getTracks().forEach((pista) => pista.stop());
         iniciar.disabled = false;
-        estado.textContent = "No se ha podido iniciar la captura. Comprueba la cámara, el micrófono y sus permisos.";
+        estado.textContent =
+            "No se ha podido iniciar la captura. Comprueba la cámara, el micrófono y sus permisos.";
     }
 });
 
