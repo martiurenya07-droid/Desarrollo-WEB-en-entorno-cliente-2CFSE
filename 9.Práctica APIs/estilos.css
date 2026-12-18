@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+li, button, select {
+    margin: 10px 0;
+}
+button, select {
+    padding: 8px;
+}
+a {
+    color: #1556a0;
+}
+body.claro, body.claro a {
+    color: white;
+}
+video {
+    display: block;
+    width: 640px;
+    max-width: 100%;
+    margin: 16px 0;
+    background: black;
+}
